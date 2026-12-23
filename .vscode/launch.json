@@ -11,9 +11,9 @@
       "module": "uvicorn",
       "args": [
         "src.app:app",
-        "--reload",
-        "--reload-include",
-        "src/static/*"
+        "--reload"
+       // "--reload-include",
+       // "src/static/*"
       ],
       "jinja": true
     }
